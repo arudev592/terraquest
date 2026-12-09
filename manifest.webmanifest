@@ -1,0 +1,20 @@
+{
+  "name": "TerraQuest — Real-Life Adventure RPG",
+  "short_name": "TerraQuest",
+  "description": "Level up in real life by completing outdoor missions, endurance hikes, and creative field challenges.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1210",
+  "theme_color": "#0f1c17",
+  "categories": ["games", "fitness", "lifestyle", "navigation"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
